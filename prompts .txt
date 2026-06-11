@@ -1,0 +1,13 @@
+1. בדיקת מסלול (Validation) – מריצים אחרי כל מיילסטון
+מתי? מיד אחרי שקלוד מסיים לכתוב את הקוד של המיילסטון הנוכחי, ולפני שאת רצה לבדוק בדפדפן.
+למה? זה "מיישר" לקלוד את הלוגיקה בראש ומוודא שאין טעות בתהליך (Flow) לפני שאת בודקת בעיניים.
+הפרומפט להעתקה:
+
+"Walk through the logic of this milestone and verify that the data flow is correct and handles all edge cases. Don't change code, just confirm."
+
+2. בדיקת מבנה (Project Structure) – מריצים רק בסוף
+מתי? אך ורק אחרי שסיימת את כל 4 המיילסטונים, והכל עובד פיקס, ויש לך 5 דקות פנויות לפני סיום הראיון.
+למה? זה "חותמת איכות" של סניור על המבנה של הפרויקט.
+הפרומפט להעתקה:
+
+"Review the project structure and verify that all files are linked correctly and follow SOLID principles. No need to change code unless there's a breaking issue."
